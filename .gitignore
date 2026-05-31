@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+study_audio_output/
+dist/
+.DS_Store
+
